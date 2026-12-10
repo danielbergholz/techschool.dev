@@ -6,6 +6,7 @@
 app = "techschool"
 primary_region = "iad"
 kill_signal = "SIGTERM"
+swap_size_mb = 256
 
 [build]
 
@@ -33,4 +34,4 @@ kill_signal = "SIGTERM"
 [[vm]]
   cpu_kind = "shared"
   cpus = 1
-  memory_mb = 512
+  memory_mb = 256
