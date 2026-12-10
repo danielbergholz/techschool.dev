@@ -2,7 +2,20 @@
   <img src="docs/assets/logo.svg" title="TechSchool" alt="TechSchool">
 </p>
 
-# Our manifesto
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.**
+>
+> The original Elixir/Phoenix course directory that lived here is no longer active. The domain [techschool.dev](https://techschool.dev) now hosts a new project with free visual and interactive guides on software engineering, LLMs, and coding agents.
+>
+> If you were looking for course discovery and peer reviews, check out [CourseShelf](https://thecourseshelf.com/).
+>
+> ---
+>
+> **Este repositório foi arquivado e não é mais mantido.**
+>
+> O diretório antigo de cursos em Elixir/Phoenix foi descontinuado. O domínio [techschool.dev](https://techschool.dev) agora abriga uma nova fase do projeto, com guias visuais e interativos gratuitos sobre engenharia de software, LLMs e agentes de código. Para descobrir e avaliar cursos, veja o [CourseShelf](https://thecourseshelf.com/).
+
+# Original manifesto (archived)
 
 Tech School is all about making tech education accessible to everyone for free. There are tons of awesome courses online, but we don't have big bucks for marketing. So, newbies often run into the expensive courses first, making it seem like you have to shell out a ton of money.
 
